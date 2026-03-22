@@ -1,0 +1,71 @@
+/* Layout adjustments for pages */
+body {
+  padding-top: 64px; /* Height of navbar */
+}
+
+.landing-page,
+.summary-page,
+.dashboard-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-xl);
+}
+
+/* Improved spacing and layout */
+.hero {
+  padding: var(--spacing-xl) 0;
+  max-width: 800px;
+  margin: 0 auto var(--spacing-xl);
+}
+
+.upload-form {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: var(--spacing-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.input-group {
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Card layouts */
+.clause-card,
+.document-card {
+  background: white;
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-md);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.clause-card:hover,
+.document-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Section spacing */
+section {
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Typography improvements */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: var(--color-subtext);
+  max-width: 600px;
+  margin: 0 auto;
+}

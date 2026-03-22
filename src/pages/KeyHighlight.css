@@ -1,0 +1,214 @@
+.key-highlight {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+    width: 100%;
+  }
+  .key-highlights-container {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 2rem;
+    margin: 2rem 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.key-highlights-container h2 {
+    color: #1e3a8a;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+  .highlight-header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #f3f4f6, #e0e7ff);
+    color: #1f2937;
+    padding: 12px 16px;
+    font-size: 14.5px;
+    font-weight: 500;
+    border-radius: 10px 10px 0 0;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.15s ease;
+  }
+  
+  .highlight-header:hover {
+    background: linear-gradient(90deg, #e0e7ff, #c7d2fe);
+  }
+  
+  .highlight-header:active {
+    transform: scale(0.98);
+  }
+  
+  .highlight-badge {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .highlight-header:hover .highlight-badge {
+    transform: scale(1.03);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  }
+  
+  .highlight-badge.positive {
+    background: #d1fae5;
+    color: #047857;
+  }
+  
+  .highlight-badge.negative {
+    background: #fee2e2;
+    color: #b91c1c;
+  }
+  
+  .highlight-badge.neutral {
+    background: #dbeafe;
+    color: #1e40af;
+  }
+  
+  .chevron {
+    font-size: 14px;
+    color: #6b7280;
+    margin-left: 12px;
+    transition: transform 0.4s ease;
+    opacity: 1;
+    transition: transform 0.4s ease, opacity 0.3s ease;
+  }
+  .key-highlight.collapsing .chevron {
+    opacity: 0.4;
+  }
+  .chevron.open {
+    transform: rotate(180deg);
+  }
+  
+  .highlight-content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 16px;
+    opacity: 0;
+    transform: translateY(-8px);
+    background: white;
+    border-top: none;
+    transition: max-height 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+      padding 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+      opacity 0.2s ease,
+      transform 0.2s ease;
+    will-change: max-height, padding, opacity, transform;
+  }
+  
+  .highlight-content.open {
+    max-height: 500px;
+    padding: 20px;
+    opacity: 1;
+    transform: translateY(0);
+    border-top: 1px solid #e5e7eb;
+    transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+      padding 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+      opacity 0.3s ease,
+      transform 0.3s ease;
+  }
+  
+  .highlight-section {
+    margin-bottom: 16px;
+    padding: 16px;
+    background: #f8fafc;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  }
+  
+  .highlight-section h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 8px; /* reduced margin to tighten */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .highlight-section blockquote {
+    margin: 0;
+    padding: 12px 16px;
+    background: white;
+    border-left: 4px solid #6366f1;
+    border-radius: 6px;
+    color: #374151;
+    font-size: 14px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  }
+  
+  .highlight-section p {
+    margin: 0;
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.5;
+  }
+  
+  /* Specific styles for Privacy Risk section */
+  .privacy-risk-section h4 {
+    font-weight: 600;
+    font-size: 15px;
+    color: #1f2937;
+    margin-bottom: 6px;
+  }
+  
+  .risk-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13px;
+    margin-left: 8px;
+    cursor: help;
+    transition: opacity 0.2s ease;
+  }
+  
+  .risk-badge:hover {
+    opacity: 0.9;
+  }
+  
+  .risk-badge.high {
+    background: #fee2e2;
+    color: #b91c1c;
+  }
+  
+  .risk-badge.medium {
+    background: #fef3c7;
+    color: #b45309;
+  }
+  
+  .risk-badge.low {
+    background: #dcfce7;
+    color: #15803d;
+  }
+  
+  .risk-badge.unknown {
+    background: #f3f4f6;
+    color: #6b7280;
+  }
+  
+  .risk-description {
+    color: #4b5563;
+    font-size: 13.5px;
+    line-height: 1.5;
+    margin-top: 0;
+    text-align: left;
+  }
+  
+  .highlight-section p,
+.risk-description,
+blockquote {
+  text-align: left;
+  margin: 0;
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.5;
+}

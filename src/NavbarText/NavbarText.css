@@ -1,0 +1,25 @@
+.shiny-text {
+  position: relative;
+  display: inline-block;
+
+  background: linear-gradient(
+    120deg,
+    rgba(232, 238, 241, 0.8) 25%,   /* near-white base */
+    rgba(255, 255, 255, 1) 50%,      /* bright white shine */
+    rgba(232, 238, 241, 0.8) 75%    /* near-white base */
+  );
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: shine 4s linear infinite;
+}
+
+@keyframes shine {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}

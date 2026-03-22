@@ -1,0 +1,142 @@
+.comparison-section {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    margin: 2rem 0;
+    margin-top: 0rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    height: 500px;
+  }
+  
+  .privacy-score-container {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .privacy-score-container h2 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 1rem;
+  }
+  
+  .score-gauge {
+    position: relative;
+    height: 200px;
+    margin: 0 auto;
+    max-width: 400px;
+  }
+  
+  .score-label {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+  
+  .score-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+  }
+  
+  .score-text {
+    display: block;
+    font-size: 1rem;
+    margin-top: 0.25rem;
+  }
+  
+  .insights-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    max-height: 500px;
+    overflow-y: auto;
+  }
+  
+  .positives-section,
+.concerns-section {
+  padding: 0.75rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  margin-top: 1.2rem;
+}
+
+.positives-section h3,
+.concerns-section h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+}
+  
+.chips-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+  
+  .chip {
+    display: flex;
+    align-items: center;
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .chip.positive {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+  }
+  
+  .chip.negative {
+    background-color: #ffebee;
+    color: #c62828;
+  }
+  
+  .chip:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .chip-icon {
+    margin-right: 0.5rem;
+  }
+  
+  .chip-text {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .no-data {
+    color: #666;
+    font-style: italic;
+  }
+  
+  @media (min-width: 768px) {
+    .insights-container {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  
+  /* Tooltip styles */
+  .chip[title] {
+    position: relative;
+  }
+  
+  .chip[title]:hover::after {
+    content: attr(title);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0.5rem;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    white-space: normal;
+    max-width: 200px;
+    z-index: 1000;
+  }

@@ -1,0 +1,158 @@
+{
+    "home": {
+        "welcome": "LexCraft",
+        "content": "Understand Policies Before You Agree.",
+        "getStarted": "Get Started",
+        "privacyTitle": "Your Privacy, Our Priority",
+        "privacyText": "We do not collect any sensitive personal data such as your location, microphone access, or contacts. Your privacy matters to us, and we ensure minimal and safe data practices.",
+        "whyTitle": "Why Clauseify?",
+        "whyText": "Legal and policy documents can be confusing. Clauseify simplifies complex clauses into clear insights, helping you make informed decisions quickly.",
+        "trustTitle": "Built for Trust & Transparency",
+        "trustText": "Clauseify is designed with transparency and users in mind. Your feedback drives our updates, ensuring features that truly matter."
+    },
+    "features": {
+        "feature1Title": "🔒 Your Privacy, Our Priority",
+        "feature1Content": "We do not collect any sensitive personal data such as your location, microphone access, or contacts. Your privacy matters to us, and we ensure minimal and safe data practices.",
+        "feature2Title": "🌟 Why Clauseify?",
+        "feature2Content": "Legal and policy documents can be confusing. Clauseify simplifies complex clauses into clear insights, helping you make informed decisions quickly.",
+        "feature3Title": "🤝 Built for Trust & Transparency",
+        "feature3Content": "Clauseify is designed with transparency and users in mind. Your feedback drives our updates, ensuring features that truly matter."
+    },
+    "documents": {
+        "my_documents": "My Documents",
+        "title": "My Documents",
+        "empty": "No documents found",
+        "fetch_error": "Failed to load documents",
+        "delete_error": "Failed to delete document",
+        "common": {
+            "loading": "Loading..."
+        },
+        "start": "Start by analyzing a privacy policy to see your documents here.",
+        "no_documents": "No Documents Yet",
+        "count": "{{count}} document(s) analyzed",
+        "delete_all": "Delete All Documents",
+        "load":"Loading documents...",
+        "retry": "Retry"
+    },
+    "summary": {
+        "no_data": "No summary data available",
+        "try": "Please try analyzing a document first.",
+        "back": "Go Back",
+        "highlight": "Key Highlights",
+        "back_btn" : "Back to Documents",
+        "key_highlights": "Key Highlights",
+        "recommendations": "Recommendations",
+        "back_to_documents": "Back to Documents",
+        "risk_level": "{{riskLevel}} RISK"
+    },
+    "navbar": {
+        "home": "Home",
+        "brand": "LexCraft",
+        "about": "About",
+        "analyze": "Analyze",
+        "contact": "Contact",
+        "documents": "Documents",
+        "login": "Login",
+        "signup": "Sign Up",
+        "logout": "Logout"
+    },
+    "analysis": {
+        "noDataTitle": "No analysis data available",
+        "risk": "Risk",
+        "policy_overview": "Policy Overview",
+        "no_insights": "No insights available",
+                "positive": "Positive",
+                "concerns": "Concerns",
+                "items": "items",
+                "policy_score": "Policy Score",
+                "score": "Score",
+                "score_categories": {
+            "low": "76-100: Low Risk",
+            "medium": "51-75: Moderate Risk",
+            "high": "0-50: High Risk"
+            },
+                "key_highlights": "Key Highlights",
+                "no_highlights": "No highlights available",
+                "recommendation": "Recommendation",
+                "storing": "Storing...",
+                "please_login": "Please login to store",
+                "store_summary": "Store Summary",
+                "back_to_home": "Back to Home",
+                "user_ontrol": "User Control",
+                "risk_level": "Trust Level",
+        "risk_levels": {
+                "high": "High Risk",
+                "medium": "Medium Risk",
+                "low": "Low Risk",
+                "unknown": "Unknown Risk"
+                },
+        "login": "User not authenticated. Please log in.",
+        "store": "Store analysis response:",
+        "failstore": "Failed to store analysis response.",
+        "transparency": "Transparency",
+        "simplicity": "Simplicity",
+        "compliance": "Compliance",
+        "noDataMessage": "Please try analyzing a document first.",
+        "goBack": "Go Back",
+        "riskLevel": {
+            "high": "HIGH",
+            "medium": "MEDIUM",
+            "low": "LOW",
+            "unknown": "UNKNOWN"
+        },
+        "riskText": "RISK",
+        "summaryTitle": "Summary",
+        "keyHighlightsTitle": "Key Highlights",
+        "positivesTitle": "Positives",
+        "negativesTitle": "Negatives",
+        "recommendationsTitle": "Recommendations",
+        "actionItemsTitle": "Action Items",
+        "alternativesTitle": "Alternatives",
+        "storingButton": "Storing...",
+        "storeSummaryButton": "Store Summary",
+        "backToHomeButton": "Back to Home",
+        "DataCollection":"Data Collection and Sharing",
+        "concernTitle": "⚠️ Concerns",
+        "positiveTitle":"✅ Positives",
+        "KeyHighlights": "Key Highlights",
+        "0-50": "0-50: High Risk",
+        "51-75": "51-75: Moderate Risk",
+        "76-100": "76-100: Low Risk",
+        "RiskLevel": "Risk Level",
+        "PolicyOverview": "📋 Policy Overview",
+        "PolicyPerformance": "Policy Performance"
+        
+    },
+    "about": {
+        "title": "About LexCraft",
+        "description": "LexCraft is an AI-powered legal document analysis tool",
+        "whatIs": "What is LexCraft?",
+        "whatIsContent": "LexCraft is an AI tool that simplifies legal documents by analyzing and explaining complex clauses in simple terms.",
+        "howItWorks": "How it works",
+        "point1Title": "Extract Important Clauses",
+        "point1Content": "Our AI identifies and extracts the most significant clauses from your legal documents.",
+        "point2Title": "Simple Explanations",
+        "point2Content": "Complex legal terms are translated into clear, easy-to-understand language.",
+        "point3Title": "Interactive Q&A",
+        "point3Content": "Ask follow-up questions about any part of the document for better understanding."
+    },
+    "landing": {
+    "app_name": "App Name",
+    "appNamePlaceholder":" e.g Instagram",
+    "policyPlaceholder":"       Drop file here or paste policy text here...",
+    "analyzing": "Analyzing...",
+    "analyzeDocument": "Analyze",
+    "policy_text": "Privacy Policy Text",
+    "submit_button": "Analyze Document",
+    "error_message": "Please fill in all fields"
+    },
+    "customApp": {
+    "title": "Analyze Custom App"
+    },
+    "categories": {
+            "productivity": "Productivity",
+            "entertainment": "Entertainment",
+            "utility": "Utility",
+            "foodAndDrink": "Food and Drink"
+    }
+}

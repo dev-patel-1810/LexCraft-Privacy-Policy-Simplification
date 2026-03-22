@@ -1,0 +1,303 @@
+.navbar {
+  background: linear-gradient(
+    to right,
+    rgba(17, 34, 51, 0.96),   /* #112233 dark navy */
+    rgba(30, 61, 88, 0.92)    /* #1E3D58 navy */
+  );
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  
+  /* Multi-color subtle border glow */
+  border-bottom: 0.8px solid transparent;
+  border-image: linear-gradient(
+    to right, 
+    #e8eef1,       /* soft white */
+    #43b0f1,       /* Blue Grotto */
+    #057dcd        /* Royal Blue */
+  ) 1;
+  
+  /* Colored subtle glow below navbar for depth */
+  box-shadow:
+    0 4px 12px rgba(4, 80, 190, 0.35),   /* blue glow */
+    0 1px 4px rgba(232, 238, 241, 0.15); /* soft white highlight */
+  
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: 65px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 var(--spacing-xl);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #e8eef1;
+  letter-spacing: -0.5px;
+  margin-left: -4rem;
+  padding-left: 1rem;
+}
+
+.navbar-logo {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+  margin-left: -0.5rem;
+}
+
+/* =================== Links =================== */
+.navbar-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-left: var(--spacing-xl);
+}
+
+.main-nav-links {
+  display: flex;
+  gap: var(--spacing-xl);
+  margin: 0 auto;
+  padding: 0 var(--spacing-xl);
+  transform: translateX(40px);
+}
+
+.navbar-links a {
+  color: #e5e7eb;
+  font-weight: 500;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  transition: all 0.2s ease;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.navbar-links a:hover {
+  color: white;
+  background-color: rgba(144, 180, 255, 0.12);
+}
+
+
+.navbar-links a.active {
+  color: #ffffff;
+  font-weight: 900;
+  position: relative;
+  text-shadow: 0 2px 8px rgba(67, 176, 241, 0.12);
+}
+
+.navbar-links a.active::after {
+  content: '';
+  position: absolute;
+  left: var(--spacing-md);
+  right: var(--spacing-md);
+  bottom: var(--spacing-sm);
+  height: 2px;
+  background: linear-gradient(to right, 
+    rgba(255, 255, 255, 0.95),
+    rgba(237, 244, 255, 0.95),
+    rgba(224, 237, 255, 0.95)
+  );
+  border-radius: 1px;
+  box-shadow: 
+    0 1px 4px rgba(67, 176, 241, 0.15),
+    0 0 2px rgba(255, 255, 255, 0.4);
+  opacity: 0.9;
+  transform: scaleX(0.98);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.navbar-links a.active:hover::after {
+  transform: scaleX(1);
+  opacity: 1;
+}
+
+/* =================== Right-Aligned Items =================== */
+.right-nav-items {
+  display: flex;
+  gap: var(--spacing-xl);
+  align-items: center;
+  margin-left: auto;
+}
+
+/* =================== User Section =================== */
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.username {
+  color: #d1d5db;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .user-section {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .username {
+    font-size: 0.9rem;
+  }
+
+  .language-dropdown {
+    font-size: 0.85rem;
+    padding: var(--spacing-sm);
+  }
+
+  .navbar-links a {
+    font-size: 1rem;
+    padding: 0.3rem 0.6rem;
+  }
+}
+
+/* =================== Profile Icon & Dropdown =================== */
+.profile-container {
+  position: relative;
+  margin-left: var(--spacing-md);
+}
+
+.profile-icon {
+  background-color: #b5dbf7;
+  color: #1e3d58;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 1.3rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  border: 2px solid transparent;
+  
+}
+
+.profile-icon:hover {
+  background-color: #b5dbf7;
+  transform: scale(1.05);
+  border: 1px solid #1e3d58; /* subtle bright blue border */
+  box-shadow: 0 0 5px #43b0f1; 
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  background-color: #b5dbf7;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent; /* same border color */
+  box-shadow: 0 2.5px 24px rgba(67, 176, 241, 0.2); 
+  padding: var(--spacing-md);
+  min-width: 160px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  color: #1e3d58;
+  backdrop-filter: blur(10px)
+}
+
+.profile-icon:hover .profile-dropdown,
+.profile-dropdown:hover {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.profile-username {
+  color: #1e3d58;
+  font-size: 0.95rem;
+  text-align: center;
+  padding: var(--spacing-sm) 0;
+  border-bottom: 1px solid transparent;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.profile-dropdown .nav-button {
+  width: 100%;
+  background-color: transparent;
+  color: #057dcd;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.profile-dropdown .nav-button:hover {
+  background-color: rgba(5, 125, 205, 0.1);
+ /* subtle red tint */
+  transform: scale(1.03);
+  box-shadow: 0 2px 8px rgba(127, 90, 240, 0.4);
+}
+
+/* =================== Language Selector =================== */
+.language-selector {
+  display: flex;
+  align-items: center;
+}
+
+.language-dropdown {
+  padding: var(--spacing-sm) var(--spacing-md);
+  padding-right: calc(var(--spacing-md) * 2.5);
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  background-color: #b5dbf7;
+  color: #1e3d58;
+  font-size: 0.9rem;
+  min-width: 120px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  appearance: none;
+  font-weight: 600;
+
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%231e3d58' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14L2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right var(--spacing-md) center;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.language-dropdown:hover,
+.language-dropdown:focus {
+  border: 1px solid #1e3d58; /* subtle bright blue border */
+  box-shadow: 0 0 10px #43b0f1; 
+  transform: 1;
+}
+
+.language-dropdown option {
+  background-color: #b5dbf7;
+  border: 1px solid #1e3d58;
+  color: #1e3d58;
+}
+
+/* =================== Utility: Recommendation Box =================== */
+.recommendation-box {
+  background-color: rgba(173, 216, 230, 0.3); /* light blueish */
+  border: 1px solid rgba(173, 216, 230, 0.5);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  margin: 1rem 0;
+  color: #0c0c12;
+}

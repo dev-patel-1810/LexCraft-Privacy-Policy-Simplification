@@ -1,0 +1,26 @@
+:root {
+  /* Colors */
+  --color-background: #F8FAFC;
+  --color-heading: #0F172A;
+  --color-text: #0F172A;
+  --color-subtext: #64748B;
+  --color-border: #CBD5E1;
+  --color-primary: #6366F1;
+  --color-primary-hover: #4F46E5;
+  --color-input-border: #C7D2FE;
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  
+  /* Border Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  
+  /* Font */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
